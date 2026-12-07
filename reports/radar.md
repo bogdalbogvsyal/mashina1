@@ -1,6 +1,6 @@
 # Радар: где цены говорят о дефиците
 
-Запуск 2026-11-30 17:05 UTC. Работает сам, по расписанию в GitHub Actions, каждую неделю. Правило записано в `mashina/radar.py`.
+Запуск 2026-12-07 17:13 UTC. Работает сам, по расписанию в GitHub Actions, каждую неделю. Правило записано в `mashina/radar.py`.
 Списки полные, ни один товар не выбран вручную. Строка наверху — это вопрос «почему?», а не ответ:
 цена растёт и из-за пошлин, разовых событий, пересчёта индекса.
 
@@ -9,40 +9,40 @@
 
 ## А. Цены производителей ЕС по отраслям
 
-Источник: Eurostat, все опубликованные коды отраслей. Рядов: 295, месяц 2026-09. Медианный рост за 24 месяца: +3.9%. Держатся у максимума: 88% рядов.
+Источник: Eurostat, все опубликованные коды отраслей. Рядов: 295, месяц 2026-10. Медианный рост за 24 месяца: +4.2%. Держатся у максимума: 88% рядов.
 
 | Что подорожало и держится | 24 мес. | 12 мес. | 36 мес. | priority_35 |
 |---|---|---|---|---|
-| Manufacture of refined petroleum products [C192] | +70% | +72% | +33% | medium |
-| Manufacture of coke and refined petroleum products [C19] | +69% | +72% | +32% | medium |
-| Copper production [C2444] | +35% | +34% | +42% | medium |
-| Mining of metal ores [B07] | +35% | +33% | +33% | medium |
-| MIG - energy [MIG_NRG] | +32% | +35% | +16% | medium |
-| Manufacture of basic precious and other non-ferrous metals [C244] | +31% | +25% | +36% | medium |
-| Manufacture of jewellery and related articles [C3212] | +31% | +17% | +42% | medium |
-| Manufacture of jewellery, bijouterie and related articles [C321] | +26% | +14% | +36% | medium |
-| Extraction of crude petroleum and natural gas [B06] | +23% | +41% | +13% | medium |
-| Other non-ferrous metal production [C2445] | +23% | +25% | +15% | medium |
-| Electricity, gas, steam and air conditioning supply [D35] | +22% | +24% | +12% | medium |
-| Electricity, gas, steam and air conditioning supply [D] | +21% | +24% | +11% | medium |
-| Aluminium production [C2442] | +18% | +18% | +19% | medium |
-| Lead, zinc and tin production [C2443] | +16% | +16% | +14% | medium |
-| Manufacture of basic metals [C24] | +15% | +15% | +14% | medium |
-| Mining and quarrying [B] | +13% | +17% | +10% | medium |
-| Casting of other non-ferrous metals [C2454] | +13% | +10% | +16% | medium |
+| Manufacture of refined petroleum products [C192] | +66% | +75% | +39% | medium |
+| Manufacture of coke and refined petroleum products [C19] | +66% | +76% | +38% | medium |
+| Extraction of crude petroleum and natural gas [B06] | +58% | +79% | +41% | medium |
+| Copper production [C2444] | +37% | +33% | +50% | medium |
+| MIG - energy [MIG_NRG] | +36% | +41% | +22% | medium |
+| Mining of metal ores [B07] | +31% | +30% | +37% | medium |
+| Manufacture of basic precious and other non-ferrous metals [C244] | +29% | +22% | +39% | medium |
+| Electricity, gas, steam and air conditioning supply [D35] | +28% | +31% | +18% | medium |
+| Electricity, gas, steam and air conditioning supply [D] | +28% | +31% | +17% | medium |
+| Mining and quarrying [B] | +22% | +26% | +18% | medium |
+| Other non-ferrous metal production [C2445] | +20% | +23% | +14% | medium |
+| Aluminium production [C2442] | +17% | +17% | +19% | medium |
+| Manufacture of other organic basic chemicals [C2014] | +15% | +22% | +11% | medium |
+| Manufacture of basic metals [C24] | +15% | +14% | +16% | medium |
+| Manufacture of basic chemicals, fertilisers and nitrogen compounds, plastics and synthetic rubber in primary forms [C201] | +14% | +16% | +10% | medium |
+| Casting of other non-ferrous metals [C2454] | +13% | +9% | +15% | medium |
+| Industry (except construction, sewerage, waste management and remediation activities), except food, beverages and tobacco [B-E36_X_FOOD] | +13% | +13% | +10% | medium |
+| Manufacture of other electronic and electric wires and cables [C2732] | +12% | +12% | +16% | medium |
 | Repair of other equipment [C3319] | +12% | +6% | +14% | medium |
-| Manufacture of other electronic and electric wires and cables [C2732] | +12% | +11% | +14% | medium |
-| Sawmilling and planing of wood [C161] | +11% | +4% | +17% | medium |
-| Manufacture of basic chemicals, fertilisers and nitrogen compounds, plastics and synthetic rubber in primary forms [C201] | +11% | +13% | +9% | medium |
-| Manufacture of other inorganic basic chemicals [C2013] | +11% | +8% | +10% | medium |
-| Industry (except construction, sewerage, waste management and remediation activities), except food, beverages and tobacco [B-E36_X_FOOD] | +11% | +11% | +8% | medium |
+| Manufacture of chemicals and chemical products [C20] | +12% | +12% | +9% | medium |
+| Manufacture of loaded electronic boards [C2612] | +11% | +10% | +12% | medium |
+| Lead, zinc and tin production [C2443] | +11% | +14% | +14% | medium |
+| Manufacture of industrial gases [C2011] | +11% | +14% | +8% | medium |
+| Mining and quarrying; manufacturing; electricity, gas, steam and air conditioning supply [B-D] | +11% | +11% | +9% | medium |
+| Manufacture of other inorganic basic chemicals [C2013] | +11% | +8% | +11% | medium |
 | Manufacture of other chemical products n.e.c. [C2059] | +11% | +10% | +8% | medium |
-| Manufacture of other organic basic chemicals [C2014] | +11% | +18% | +8% | medium |
-| Manufacture of imitation jewellery and related articles [C3213] | +10% | +6% | +11% | medium |
-| Manufacture of wiring and wiring devices [C273] | +10% | +9% | +13% | medium |
-| Mining and quarrying; manufacturing; electricity, gas, steam and air conditioning supply [B-D] | +10% | +10% | +7% | medium |
-| Manufacture of chemicals and chemical products [C20] | +10% | +11% | +8% | medium |
-| Manufacture of other chemical products [C205] | +10% | +9% | +7% | medium |
+| Industry (except construction, sewerage, waste management and remediation activities) [B-E36] | +11% | +11% | +8% | medium |
+| Manufacture of wiring and wiring devices [C273] | +10% | +9% | +14% | medium |
+| Manufacture of imitation jewellery and related articles [C3213] | +10% | +6% | +12% | medium |
+| Sawmilling and planing of wood [C161] | +10% | +3% | +17% | medium |
 
 Взгляд назад, верх списка в декабре каждого года:
 
@@ -55,31 +55,25 @@
 
 ## Б. Мировые цены на сырьё
 
-Источник: Всемирный банк, все товары таблицы. Рядов: 67, месяц 2026-10. Медианный рост за 24 месяца: +12.6%. Держатся у максимума: 31% рядов.
+Источник: Всемирный банк, все товары таблицы. Рядов: 67, месяц 2026-11. Медианный рост за 24 месяца: +10.7%. Держатся у максимума: 22% рядов.
 
 | Что подорожало и держится | 24 мес. | 12 мес. | 36 мес. | priority_35 |
 |---|---|---|---|---|
-| Natural gas, Europe | +121% | +162% | +96% | medium |
-| Natural gas index | +89% | +86% | +60% | medium |
-| Fish meal | +73% | +61% | +55% | medium |
-| Crude oil, Brent | +65% | +93% | +37% | medium |
-| Copper | +52% | +35% | +83% | medium |
-| Crude oil, average | +47% | +72% | +22% | medium |
-| DAP | +40% | +7% | +50% | medium |
-| Crude oil, Dubai | +37% | +60% | +13% | medium |
-| Crude oil, WTI | +36% | +62% | +14% | medium |
-| Lamb ** | +34% | +18% | +35% | medium |
-| Liquefied natural gas, Japan | +32% | +49% | +31% | medium |
-| Rubber, TSR20 ** | +27% | +49% | +76% | medium |
-| Chicken ** | +24% | +7% | +16% | medium |
-| Soybeans | +17% | +27% | -3% | medium |
-| Tea, Mombasa | +13% | +4% | +8% | medium |
-| Phosphate rock | +11% | +11% | -51% | medium |
-| Sugar, US | +10% | +19% | -6% | medium |
-| Rubber, RSS3 | +8% | +42% | +76% | medium |
-| Soybean meal | +7% | +27% | -12% | medium |
-| Groundnut oil ** | +6% | +14% | -5% | medium |
-| Coal, Australian | +4% | +42% | +7% | medium |
+| Natural gas, Europe | +104% | +172% | +96% | medium |
+| Natural gas index | +81% | +76% | +65% | medium |
+| DAP | +36% | +10% | +46% | medium |
+| Palm kernel oil | +31% | +22% | +172% | medium |
+| Liquefied natural gas, Japan | +30% | +49% | +31% | medium |
+| Lamb ** | +29% | +16% | +43% | medium |
+| Soybean meal | +17% | +9% | -21% | medium |
+| Sunflower oil | +15% | +8% | +55% | medium |
+| Tea, Mombasa | +11% | +9% | +14% | medium |
+| Sugar, US | +7% | +22% | -9% | medium |
+| Sawnwood, Malaysian | +4% | +1% | +7% | medium |
+| Sawnwood, Cameroon | +4% | +1% | +7% | medium |
+| Rice, Thai 25% | +2% | +37% | -13% | medium |
+| Rice, Thai A.1 | +1% | +46% | -14% | medium |
+| Rice, Thai 5% | +0% | +39% | -14% | medium |
 
 Взгляд назад, верх списка в декабре каждого года:
 
