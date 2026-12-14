@@ -3,12 +3,12 @@
 "federal_register": {
 "status": 200,
 "seconds": 0.1,
-"sample": "{\"description\":\"Documents published on or after 10/01/2026 and of type Rule\",\"count\":495,\"total_pages\":495,\"next_page_url\":\"https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-01&conditions%5Btype%5D%5B%5D=RULE&format=json&page=2&per_page=1&search_after"
+"sample": "{\"description\":\"Documents published on or after 10/01/2026 and of type Rule\",\"count\":563,\"total_pages\":563,\"next_page_url\":\"https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-01&conditions%5Btype%5D%5B%5D=RULE&format=json&page=2&per_page=1&search_after"
 },
 "eurlex_rss": {
 "status": 200,
 "seconds": 0.3,
-"sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" media=\"screen\" href=\"./../screen-rss.xsl\"?>\n<rss version=\"2.0\">\n<channel xmlns:dc=\"http://purl.org/dc/elements/1.1/\">\n   <title>1 - All Parliament and Council legislation</title>\n   <pubDate>Mon, 07 Dec 2026 18:08:58 +0100</pubD"
+"sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" media=\"screen\" href=\"./../screen-rss.xsl\"?>\n<rss version=\"2.0\">\n<channel xmlns:dc=\"http://purl.org/dc/elements/1.1/\">\n   <title>1 - All Parliament and Council legislation</title>\n   <pubDate>Mon, 14 Dec 2026 23:32:01 +0100</pubD"
 },
 "comext_bulk": {
 "status": 200,
@@ -25,7 +25,7 @@
 "status": "error: <HTTPError 403: 'Forbidden'>"
 }
 },
-"run": "2026-12-07 17:13 UTC",
+"run": "2026-12-14 22:53 UTC",
 "eu": {
 "stale_months": 2,
 "all": {
@@ -11364,7 +11364,7 @@
 "unit": "I21",
 "geo": "EU27_2020"
 },
-"updated": "2026-12-05T11:00:00+0100"
+"updated": "2026-12-12T11:00:00+0100"
 },
 "commodities": {
 "stale_months": 1,
