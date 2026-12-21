@@ -3,16 +3,16 @@
 "federal_register": {
 "status": 200,
 "seconds": 0.1,
-"sample": "{\"description\":\"Documents published on or after 10/01/2026 and of type Rule\",\"count\":563,\"total_pages\":563,\"next_page_url\":\"https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-01&conditions%5Btype%5D%5B%5D=RULE&format=json&page=2&per_page=1&search_after"
+"sample": "{\"description\":\"Documents published on or after 10/01/2026 and of type Rule\",\"count\":619,\"total_pages\":619,\"next_page_url\":\"https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-01&conditions%5Btype%5D%5B%5D=RULE&format=json&page=2&per_page=1&search_after"
 },
 "eurlex_rss": {
 "status": 200,
 "seconds": 0.3,
-"sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" media=\"screen\" href=\"./../screen-rss.xsl\"?>\n<rss version=\"2.0\">\n<channel xmlns:dc=\"http://purl.org/dc/elements/1.1/\">\n   <title>1 - All Parliament and Council legislation</title>\n   <pubDate>Mon, 14 Dec 2026 23:32:01 +0100</pubD"
+"sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" media=\"screen\" href=\"./../screen-rss.xsl\"?>\n<rss version=\"2.0\">\n<channel xmlns:dc=\"http://purl.org/dc/elements/1.1/\">\n   <title>1 - All Parliament and Council legislation</title>\n   <pubDate>Mon, 21 Dec 2026 14:07:39 +0100</pubD"
 },
 "comext_bulk": {
 "status": 200,
-"seconds": 0.7,
+"seconds": 0.8,
 "sample": "<!DOCTYPE html>\r\n<html><head><title>Bulk Download</title>\r\n<meta http-equiv=\"content-type\" content=\"text/html; charset=UTF-8\" />\r\n<meta name=\"robots\" content=\"noindex\" />\r\n<meta http-equiv=\"expires\" content=\"0\" />\r\n<meta http-equiv=\"pragma\" content=\"no-cache\" />\r\n<title></title>\r\n<script type=\"text/"
 },
 "eu": {
@@ -25,7 +25,7 @@
 "status": "error: <HTTPError 403: 'Forbidden'>"
 }
 },
-"run": "2026-12-14 22:53 UTC",
+"run": "2026-12-21 13:12 UTC",
 "eu": {
 "stale_months": 2,
 "all": {
@@ -11364,7 +11364,7 @@
 "unit": "I21",
 "geo": "EU27_2020"
 },
-"updated": "2026-12-12T11:00:00+0100"
+"updated": "2026-12-18T11:00:00+0100"
 },
 "commodities": {
 "stale_months": 1,
